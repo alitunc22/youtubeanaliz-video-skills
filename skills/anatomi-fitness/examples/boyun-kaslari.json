@@ -1,0 +1,22 @@
+{
+  "baslik": "Boyun kasını neden çalıştırmalısın?",
+  "dil": "tr",
+  "format": "16:9",
+  "ses": {"motor": "piper"},
+  "sahneler": [
+    {"tip": "baslik", "metin": "Vücudun gelişmiyor gibi mi? Eksik olan kas boynun olabilir.",
+     "veri": {"yazi": "Eksik olan kas: boyun", "vurgu": "boyun", "alt": "çoğu programda yok"}},
+    {"tip": "figur", "metin": "Göğüs, sırt, kol çalışıyorsun ama boyun programında hiç yok.",
+     "veri": {"vurgu": ["boyun", "trapez"], "etiket": "Boyun + trapez", "an": "boyun", "not": "Programların çoğunda atlanıyor"}},
+    {"tip": "karsilastir", "metin": "Aynı vücut, aynı yüz. Tek fark boyun kalınlığı.",
+     "veri": {"sol": {"yazi": "İnce boyun", "boyun": 0.75, "isaret": "x", "an": "Aynı"},
+              "sag": {"yazi": "Kalın boyun", "boyun": 1.35, "kutle": 1.1, "vurgu": ["boyun"], "isaret": "tik", "an": "Tek"}}},
+    {"tip": "liste", "metin": "Üç hareketle başla: boyun bükme, yana bükme ve omuz silkme.",
+     "veri": {"vurgu": ["boyun", "trapez"], "maddeler": [
+       {"yazi": "Boyun bükme", "set": "3 × 15", "an": "bükme"},
+       {"yazi": "Yana bükme", "set": "3 × 12", "an": "yana"},
+       {"yazi": "Omuz silkme", "set": "3 × 12", "an": "omuz"}]}},
+    {"tip": "sayac", "metin": "Haftada iki gün, on dakika yeter.",
+     "veri": {"sayi": 10, "son": " dk", "yazi": "haftada 2 gün yeter"}}
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "surum": "1.0.0",
+  "depo": "youtubeanaliz-video-skills",
+  "gereksinimler": "Claude Code, Python 3.10+ ve numpy, Node.js 18+, FFmpeg; ses için Piper (ücretsiz) ya da OpenRouter anahtarı",
+  "skiller": [
+    {
+      "slug": "eskiz-anlatim",
+      "ad": "Eskiz Anlatım",
+      "ne_uretir": "Beyaz kâğıtta kalemle çizilip renkli kalemle boyanan çizimler ve söylendikçe yazılan el yazısı başlıklarla anlatım videosu.",
+      "uygun": "Hayatta kalma, nasıl yapılır, ipucu ve \"şu olursa ne yapmalı\" videoları",
+      "ilham": "Sketchocalypse",
+      "zip": "eskiz-anlatim-v1.0.0.zip",
+      "sha256": "15f2e7a5951313e6992d0ad873a956c52109f96ddae5db00b69c9cf0ed7d3ff2",
+      "boyut": 40080,
+      "gif": "onizleme/eskiz-anlatim.gif",
+      "poster": "onizleme/eskiz-anlatim.jpg"
+    },
+    {
+      "slug": "eger-olsaydin",
+      "ad": "Eğer Olsaydın",
+      "ne_uretir": "\"Eğer 1985'te bakkal olsaydın?\" gibi ikinci tekil şahısla anlatılan, düz renkli dönem sahneli ve büyük yıl kartlı hikâye videosu.",
+      "uygun": "Tarih, nostalji ve dönem hikâyeleri",
+      "ilham": "Senin Devrin",
+      "zip": "eger-olsaydin-v1.0.0.zip",
+      "sha256": "168a149fb8a3b3f7f5531d247fdf54dcae744ae33b297a72651bf2df194c7ad8",
+      "boyut": 88623,
+      "gif": "onizleme/eger-olsaydin.gif",
+      "poster": "onizleme/eger-olsaydin.jpg"
+    },
+    {
+      "slug": "anatomi-fitness",
+      "ad": "Anatomi Fitness",
+      "ne_uretir": "Gri anatomi figüründe kırmızıyla yanıp sönen kas grubu, bantlı polaroid karşılaştırmalar ve set × tekrar listesiyle fitness anlatım videosu.",
+      "uygun": "Egzersiz, kas grubu ve duruş videoları",
+      "ilham": "Captain Workout",
+      "zip": "anatomi-fitness-v1.0.0.zip",
+      "sha256": "ecb821ae9a40768631c7292b2e03e11f552ad1050263bc6eb7cf91d861a2e898",
+      "boyut": 127418,
+      "gif": "onizleme/anatomi-fitness.gif",
+      "poster": "onizleme/anatomi-fitness.jpg"
+    }
+  ]
+}

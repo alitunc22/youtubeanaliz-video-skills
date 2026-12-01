@@ -1,0 +1,24 @@
+{
+  "baslik": "Elektrik kesilince soğuktan korunmak",
+  "dil": "tr",
+  "format": "16:9",
+  "ses": {"motor": "piper", "hiz": 1.0},
+  "sahneler": [
+    {"tip": "baslik", "metin": "Elektrik kesildi, kış geldi. Sana sıcak kalmanın yolunu göstereyim.",
+     "veri": {"satirlar": ["Sıcak kalmanın", "yolunu göstereyim"]}},
+    {"tip": "cizim", "metin": "Ateş ilk akla gelen çözüm ama duman ve odun her zaman yetmez.",
+     "veri": {"ikon": "ates", "yazi": "Ateş her zaman yetmez", "konum": "ust"}},
+    {"tip": "cizim", "metin": "Asıl ısı kaynağın kendi vücudun. O ısıyı tutman gerekiyor.",
+     "veri": {"ikon": "insan", "yazi": "Isı kaynağı: vücudun", "konum": "alt"}},
+    {"tip": "ikili", "metin": "Tek kalın mont yerine ince katmanlar giy. Aradaki hava seni sıcak tutar.",
+     "veri": {"sol": {"ikon": "canta", "yazi": "Tek kalın mont", "isaret": "x", "an": "Tek"},
+              "sag": {"ikon": "insan", "yazi": "İnce katmanlar", "isaret": "tik", "an": "ince"}}},
+    {"tip": "liste", "metin": "Kısaca: katman giy, başını ört, kuru kal.",
+     "veri": {"baslik": "Kısaca", "maddeler": [
+       {"ikon": "canta", "yazi": "Katman giy", "an": "katman"},
+       {"ikon": "kar", "yazi": "Başını ört", "an": "başını"},
+       {"ikon": "su", "yazi": "Kuru kal", "an": "kuru"}]}},
+    {"tip": "buyuk", "metin": "Ve unutma: ıslak giysi, soğuktan daha tehlikelidir.",
+     "veri": {"yazi": "Kuru kal!", "renk": "pas", "alt": "ıslak giysi tehlikelidir", "an": "unutma"}}
+  ]
+}

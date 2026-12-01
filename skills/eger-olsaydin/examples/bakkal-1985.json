@@ -1,0 +1,22 @@
+{
+  "baslik": "Eğer 1985'te mahalle bakkalı olsaydın?",
+  "dil": "tr",
+  "format": "16:9",
+  "ses": {"motor": "piper"},
+  "sahneler": [
+    {"tip": "yil", "metin": "Bin dokuz yüz seksen beş. Küçük bir mahallede bakkal dükkânın var.",
+     "veri": {"ust": "Eğer bakkal olsaydın", "yil": "1985", "yer": "Küçük bir mahalle, köşedeki dükkân", "an": "Küçük"}},
+    {"tip": "sahne", "metin": "Sabah altıda kepengi açıyorsun. İlk müşteri her zamanki gibi ekmek almaya geliyor.",
+     "veri": {"mekan": "sokak", "karakterler": [{"x": 700, "sapka": "kasket", "ceket": "zeytin", "an": 0},
+              {"x": 1250, "sapka": "yemeni", "ceket": "kirmizi", "poz": "el", "an": "müşteri", "yon": -1}],
+              "yazi": "Sabah 06.00", "yazi_an": "Sabah"}},
+    {"tip": "sahne", "metin": "Defterin dolu. Herkes veresiye alıyor, ödemeyi ay sonuna bırakıyor.",
+     "veri": {"mekan": "kahve", "karakterler": [{"x": 760, "sapka": "kasket", "ceket": "zeytin", "ifade": "uzgun", "an": 0}],
+              "esyalar": [{"ad": "gazete", "x": 1150, "y": 860, "an": "veresiye"}]}},
+    {"tip": "yakin", "metin": "Akşam olunca bir bardak çay koyuyorsun ve günün hesabını yapıyorsun.",
+     "veri": {"karakterler": [{"x": 760, "sapka": "kasket", "ceket": "zeytin", "ifade": "gulumse"}],
+              "esyalar": [{"ad": "cay", "x": 1240, "y": 900, "olcek": 1.6, "an": "çay"}], "kamera": "1.05,0,0"}},
+    {"tip": "soru", "metin": "Sen olsan veresiye defterini kapatır mıydın?",
+     "veri": {"soru": "Veresiye defterini kapatır mıydın?", "alt": "Yorumlara yaz"}}
+  ]
+}
