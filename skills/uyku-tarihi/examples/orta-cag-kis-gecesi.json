@@ -1,0 +1,85 @@
+{
+  "baslik": "Orta Çağ'da bir köyde kış gecesi",
+  "dil": "tr",
+  "format": "16:9",
+  "ses": {
+    "motor": "piper",
+    "hiz": 1.25
+  },
+  "sahneler": [
+    {
+      "tip": "acilis",
+      "metin": "Gözlerini kapat. Bu gece seni çok eskilere, Orta Çağ'da küçük bir köye götürüyorum.",
+      "sure": 8,
+      "veri": {
+        "seri": "Uyku için tarih",
+        "baslik": "Orta Çağ'da bir kış gecesi",
+        "alt": "yavaşça dinle",
+        "an": "götürüyorum"
+      }
+    },
+    {
+      "tip": "manzara",
+      "metin": "Güneş erkenden batmış. Tepelerin ardında ay yükseliyor, köyün evlerinde tek tük ışık yanıyor.",
+      "sure": 9,
+      "veri": {
+        "mekan": "koy",
+        "yazi": "Köyde akşam",
+        "yazi_an": "Güneş",
+        "kar": true
+      }
+    },
+    {
+      "tip": "yakin",
+      "metin": "Evlerde ışık, çoğu zaman tek bir mumdan ya da ocaktan geliyor. Herkes o sıcaklığın çevresinde toplanıyor.",
+      "sure": 9,
+      "veri": {
+        "nesne": "mum"
+      }
+    },
+    {
+      "tip": "manzara",
+      "metin": "İçeride hava ağır ve sıcak. Pencerenin dışında soğuk bir gece, içeride sessiz bir oda var.",
+      "sure": 9,
+      "veri": {
+        "mekan": "oda"
+      }
+    },
+    {
+      "tip": "manzara",
+      "metin": "Uzakta, tepenin üstünde derebeyinin taş kalesi duruyor. Nöbetçilerin feneri karanlıkta küçük bir nokta gibi.",
+      "sure": 9,
+      "veri": {
+        "mekan": "kale",
+        "yazi": "Tepedeki kale",
+        "kar": true
+      }
+    },
+    {
+      "tip": "manzara",
+      "metin": "Köyün çevresi ormanla sarılı. Odun, bu uzun kış boyunca en değerli şey.",
+      "sure": 8,
+      "veri": {
+        "mekan": "orman",
+        "kar": true
+      }
+    },
+    {
+      "tip": "yakin",
+      "metin": "Zaman, saatle değil; güneşin doğuşu, batışı ve çan sesleriyle ölçülüyor.",
+      "sure": 8,
+      "veri": {
+        "nesne": "kumsaati"
+      }
+    },
+    {
+      "tip": "kapanis",
+      "metin": "Köy uykuya dalıyor. Sen de yavaşça bırak kendini. İyi uykular.",
+      "sure": 8,
+      "veri": {
+        "soz": "İyi uykular.",
+        "alt": "köy uykuya dalıyor"
+      }
+    }
+  ]
+}
