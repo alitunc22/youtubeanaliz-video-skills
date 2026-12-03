@@ -38,6 +38,18 @@
       "boyut": 127418,
       "gif": "onizleme/anatomi-fitness.gif",
       "poster": "onizleme/anatomi-fitness.jpg"
+    },
+    {
+      "slug": "uyku-tarihi",
+      "ad": "Uyku Tarihi",
+      "ne_uretir": "Ay ve mum ışığıyla aydınlanan katmanlı gece manzaraları, yavaş kamera ve sakin anlatımla uyumadan önce dinlenecek tarih videosu.",
+      "uygun": "Uyku için tarih, sakin belgesel ve dönem anlatımları",
+      "ilham": "Uyku ve Tarih",
+      "zip": "uyku-tarihi-v1.0.0.zip",
+      "sha256": "c034ad4354b38c11b1574ba9459c575d7ab6bfa828d4ac0696b7f36806da80dd",
+      "boyut": 89555,
+      "gif": "onizleme/uyku-tarihi.gif",
+      "poster": "onizleme/uyku-tarihi.jpg"
     }
   ]
 }

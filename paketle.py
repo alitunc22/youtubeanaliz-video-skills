@@ -37,6 +37,14 @@ SKILLER = {
         'ilham': 'Captain Workout',
         'ornek': 'boyun-kaslari.json',
     },
+    'uyku-tarihi': {
+        'ad': 'Uyku Tarihi',
+        'ne_uretir': 'Ay ve mum ışığıyla aydınlanan katmanlı gece manzaraları, yavaş kamera ve sakin anlatımla uyumadan önce dinlenecek tarih videosu.',
+        'uygun': 'Uyku için tarih, sakin belgesel ve dönem anlatımları',
+        'ilham': 'Uyku ve Tarih',
+        'ornek': 'orta-cag-kis-gecesi.json',
+        'tarih': '2026-12-03',
+    },
 }
 GEREKSINIM = 'Claude Code, Python 3.10+ ve numpy, Node.js 18+, FFmpeg; ses için Piper (ücretsiz) ya da OpenRouter anahtarı'
 
@@ -84,7 +92,7 @@ python scripts/uret.py examples/{b['ornek']} --ses yok --render --gif
 
 Hazırlayan: youtubeanaliz.com. Tarzın ilham kaynağı ve özgünlük notu: `references/SOURCES.md`.
 """, encoding='utf-8')
-    (hedef / 'CHANGELOG.md').write_text(f'# Değişiklikler\n\n## {SURUM} (2026-12-02)\n\n- İlk sürüm.\n', encoding='utf-8')
+    (hedef / 'CHANGELOG.md').write_text(f'# Değişiklikler\n\n## {SURUM} ({b.get("tarih", "2026-12-02")})\n\n- İlk sürüm.\n', encoding='utf-8')
 
 
 def test(slug):
@@ -111,7 +119,16 @@ def zip_yap(slug):
 def main():
     manifest = {'surum': SURUM, 'depo': 'youtubeanaliz-video-skills', 'gereksinimler': GEREKSINIM, 'skiller': []}
     satirlar = []
+    yalniz = sys.argv[sys.argv.index('--yalniz') + 1] if '--yalniz' in sys.argv else None
+    eski = json.loads((KOK / 'MANIFEST.json').read_text(encoding='utf-8')) if yalniz else None
     for slug, b in SKILLER.items():
+        if yalniz and slug != yalniz:
+            # --yalniz: diğer skill'lere ve zip'lerine dokunma, MANIFEST kaydını koru
+            kayit = next((k for k in eski['skiller'] if k['slug'] == slug), None)
+            if kayit:
+                manifest['skiller'].append(kayit)
+                satirlar.append(f"{kayit['sha256']}  {kayit['zip']}")
+            continue
         dagit(slug)
         if '--test-yok' not in sys.argv:
             test(slug)

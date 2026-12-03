@@ -9,6 +9,7 @@ The usage guide in Turkish is on [youtubeanaliz.com/p/video-skill.html](https://
 | [`eskiz-anlatim`](skills/eskiz-anlatim) | Beyaz kâğıtta kalemle çizilip boyanan çizimler ve el yazısı başlıklarla anlatım videosu |
 | [`eger-olsaydin`](skills/eger-olsaydin) | "Eğer 1985'te bakkal olsaydın?" tarzında, düz renkli dönem sahneli hikâye videosu |
 | [`anatomi-fitness`](skills/anatomi-fitness) | Kas grubunun kırmızıyla yandığı anatomi figürü ve polaroid karşılaştırmalı fitness videosu |
+| [`uyku-tarihi`](skills/uyku-tarihi) | Ay ve mum ışığıyla aydınlanan gece manzaraları, yavaş kamera ve sakin anlatımla uyumadan önce dinlenecek tarih videosu |
 
 ## Kurulum (kısaca)
 
